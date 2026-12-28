@@ -1,33 +1,35 @@
-A!doctype html>
+<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0b0d">
-  <meta name="description" content="The official personal website of Mahin Azam. Explore my story and find my social profiles.">
+  <meta name="description" content="Official personal website of Mahin Azam, a student interested in science, automobiles, technology and aviation. Find his Instagram, Facebook, X and Threads profiles.">
   <meta name="author" content="Mahin Azam">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://mahinazam.github.io/mahin-personal-site/">
-  <title>Mahin Azam — Personal Website</title>
+  <title>Mahin Azam | Official Personal Website</title>
 
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Mahin Azam — Personal Website">
-  <meta property="og:description" content="A personal space to connect with Mahin Azam and explore his social profiles.">
+  <meta property="og:title" content="Mahin Azam | Official Personal Website">
+  <meta property="og:description" content="Student interested in science, automobiles, technology and aviation. Explore Mahin Azam’s official social profiles.">
   <meta property="og:url" content="https://mahinazam.github.io/mahin-personal-site/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Mahin Azam — Personal Website">
-  <meta name="twitter:description" content="A personal space to connect with Mahin Azam.">
+  <meta name="twitter:title" content="Mahin Azam | Official Personal Website">
+  <meta name="twitter:description" content="Student interested in science, automobiles, technology and aviation. Connect with Mahin Azam.">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Mahin Azam",
+    "description": "Student interested in science, automobiles, technology and aviation.",
     "url": "https://mahinazam.github.io/mahin-personal-site/",
     "sameAs": [
       "https://www.instagram.com/mr.the__bluehour__/",
       "https://www.facebook.com/mahin.azam.2025",
-      "https://x.com/mahinazam034"
+      "https://x.com/mahinazam034",
+      "https://www.threads.net/@mr.the__bluejay__/"
     ]
   }
   </script>
@@ -274,7 +276,7 @@ A!doctype html>
       <div class="hero-copy">
         <div class="eyebrow">Personal website</div>
         <h1 id="hero-title">Hello, I'm <span>Mahin Azam.</span></h1>
-        <p class="hero-description">A little corner of the internet to introduce myself, share what I'm exploring, and bring all my social profiles together in one place.</p>
+        <p class="hero-description">I’m a student interested in science, automobiles, technology and aviation. This is my personal space to introduce myself and bring my official social profiles together in one place.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#connect">Explore my profiles <span aria-hidden="true">↗</span></a>
           <a class="button" href="#about">A little about me</a>
@@ -311,9 +313,9 @@ A!doctype html>
             <span class="social-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></span>
             <span><strong>X</strong><span class="handle">@mahinazam034</span></span>
           </a>
-          <a class="social-card is-placeholder reveal delay-3" id="threads-card" href="https://www.threads.net/" target="_blank" rel="noopener noreferrer" aria-label="Threads profile link to be added">
+          <a class="social-card reveal delay-3" href="https://www.threads.net/@mr.the__bluejay__/" target="_blank" rel="noopener noreferrer" aria-label="Visit Mahin Azam on Threads">
             <span class="social-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18.2 11.1c-.2-4.5-2.3-7-6.2-7-3.8 0-6.3 2.8-6.3 7.3 0 4.4 2.3 7.5 6.5 7.5 2.8 0 4.8-1.4 5.3-3.7.5-2.2-.7-3.8-3-3.8-2.1 0-3.3 1.1-3.3 2.6 0 1.1.8 1.8 2 1.8 1.1 0 2-.5 2.6-1.4"/></svg></span>
-            <span><strong>Threads</strong><span class="handle" id="threads-handle">Add your Threads profile URL</span></span>
+            <span><strong>Threads</strong><span class="handle">@mr.the__bluejay__</span></span>
           </a>
         </div>
       </div>
@@ -328,8 +330,8 @@ A!doctype html>
         <div class="about-copy reveal delay-1">
           <div class="eyebrow">A little introduction</div>
           <h2 id="about-title">About me.</h2>
-          <p>I'm Mahin Azam. This website is my personal space on the internet — a simple place to introduce myself and make it easier to find my official profiles.</p>
-          <p>I'm focused on learning, growing, exploring new ideas, and making the most of the opportunities ahead. Thanks for stopping by.</p>
+          <p>I'm Mahin Azam, a student interested in science, automobiles, technology and aviation. This website is my personal space on the internet — a place to introduce myself and make it easy to find my official social profiles.</p>
+          <p>I'm continuing to learn, explore new ideas and develop my interests. Thanks for visiting.</p>
           <div class="signature">Mahin.</div>
         </div>
       </div>
@@ -358,18 +360,6 @@ A!doctype html>
       portrait.classList.remove('is-loaded');
       portraitFallback.hidden = false;
     });
-
-    // OPTIONAL THREADS PROFILE:
-    // Replace the empty string with your exact profile URL, for example:
-    // const threadsProfileUrl = 'https://www.threads.net/@yourusername';
-    const threadsProfileUrl = '';
-    if (threadsProfileUrl.trim()) {
-      const threadsCard = document.getElementById('threads-card');
-      threadsCard.href = threadsProfileUrl;
-      threadsCard.classList.remove('is-placeholder');
-      threadsCard.setAttribute('aria-label', 'Visit Mahin Azam on Threads');
-      document.getElementById('threads-handle').textContent = 'Visit my Threads profile';
-    }
 
     // Theme switch: dark is the default; the choice is remembered on this device.
     const root = document.documentElement;
@@ -413,4 +403,3 @@ A!doctype html>
   </script>
 </body>
 </html>
-
